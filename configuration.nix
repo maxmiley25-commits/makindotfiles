@@ -45,7 +45,7 @@
       systemd-boot.enable = false;
       timeout = 1;
       grub = {
-        enable = true;
+        enable = false;
         device = "nodev";
         efiSupport = true;
       };
