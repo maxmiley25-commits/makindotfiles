@@ -12,14 +12,18 @@
       ./bash.nix
     ];
 
-  #Not for me
-  
+  #Flake
+  nix.settings = {
+   experimental-features = [ "nix-command" "flakes" ];
+   warn-dirty = false;
+};
 
   security.sudo.wheelNeedsPassword = false;
 
-  networking.hostName = "nixos"; # Define your hostname.
+  networking.hostName = "fruitsnacks"; # Define your hostname.
   
   #Window manager
+#  programs.niri.enable = true;
   programs.hyprland = {
       enable = true;
       withUWSM = true; # recommended for most users
@@ -27,7 +31,8 @@
   };
   xdg.portal = {
     	enable = true;
-    	extraPortals = with pkgs; [ xdg-desktop-portal-hyprland ];
+    	extraPortals = with pkgs; [ xdg-desktop-portal-hyprland 
+				   xdg-desktop-portal-gtk];
   };
   services.xserver.enable = true;
   services.displayManager = {
@@ -46,33 +51,25 @@
       };
     };
     plymouth = {
-      enable = false;
+      enable = true;
       theme = "spinfinity";
     };
   };
 
   #NVIDIA
-#   hardware.graphics = {
-#    enable = true;
-#    enable32Bit = true; # Recommended for Steam and 32-bit apps
-#   };
+   hardware.graphics = {
+    enable = true;
+    enable32Bit = true; # Recommended for Steam and 32-bit apps
+   };
 #   services.xserver.videoDrivers = [ "nvidia" ];
-#   hardware.nvidia = {
-#     # Required for RTX 50-series (Blackwell) GPUs
-#     open = true;
-
-     # Required for Wayland compositors
-#     modesetting.enable = true;
-
-     # Enable the nvidia-settings control panel
- #    nvidiaSettings = true;
-
-     # Use the standard stable driver branch
-#     package = config.boot.kernelPackages.nvidiaPackages.latest;
-#   };
+   hardware.nvidia = {
+     # Required for RTX 50-series (Blackwell) GPUs
+     open = true;
+     modesetting.enable = true;
+     nvidiaSettings = true;
+     package = config.boot.kernelPackages.nvidiaPackages.stable;
+   };
    # boot.kernelParams = [ "nvidia_drm.fbdev=0" ];
-    # Load NVIDIA modules early to prevent display manager race conditions
-   # boot.initrd.kernelModules = [ "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
 
 
   # Enable networking
@@ -120,6 +117,7 @@
     extraGroups = [ "networkmanager" "wheel" ];
     packages = with pkgs; [
       kdePackages.kate
+      kdePackages.dolphin
     #  thunderbird
     ];
   };
