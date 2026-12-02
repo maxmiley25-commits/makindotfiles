@@ -6,10 +6,11 @@
 
 {
   imports =
-    [ # Include the results of the hardware scan.
+    [
       ./hardware-configuration.nix
       ./packages.nix
       ./bash.nix
+      ./nvim.nix
     ];
 
   #Flake
@@ -54,6 +55,20 @@
       enable = true;
       theme = "spinfinity";
     };
+    kernelPackages = pkgs.linuxPackages_latest;
+    blacklistedKernelModules = [ "nouveau" ];
+    initrd.kernelModules = [ "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
+
+    # Enable "Silent boot"
+    consoleLogLevel = 3;
+    kernelParams = [
+      "quiet"
+      "rd.udev.log_level=3"
+      "rd.systemd.show_status=auto"
+      "i915.enable_guc=0"
+      "nvidia_drm.modeset=1"
+      "nvidia_drm.fbdev=1"
+    ];
   };
 
   #NVIDIA
@@ -61,16 +76,14 @@
     enable = true;
     enable32Bit = true; # Recommended for Steam and 32-bit apps
    };
-#   services.xserver.videoDrivers = [ "nvidia" ];
+   services.xserver.videoDrivers = [ "nvidia" ];
    hardware.nvidia = {
      # Required for RTX 50-series (Blackwell) GPUs
      open = true;
      modesetting.enable = true;
      nvidiaSettings = true;
-     package = config.boot.kernelPackages.nvidiaPackages.stable;
+     package = config.boot.kernelPackages.nvidiaPackages.latest;
    };
-   # boot.kernelParams = [ "nvidia_drm.fbdev=0" ];
-
 
   # Enable networking
   networking.networkmanager.enable = true;
@@ -127,8 +140,8 @@
   services.displayManager.autoLogin.user = "fruitsnacks";
 
   # Install firefox.
-  programs.firefox.enable = true;
-  #programs.steam.enable = true;
+  programs.steam.enable = true;
+  programs.google-chrome.enable = true;
 
   #Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.

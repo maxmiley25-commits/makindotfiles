@@ -7,7 +7,6 @@ environment.systemPackages = with pkgs; [
 	wayland
 	hyprpaper
 	git
-	vesktop
 	steam
 	waybar
 	kitty
@@ -31,7 +30,7 @@ environment.systemPackages = with pkgs; [
 	networkmanager
 	piper
 	ghostty
-	
+	discord
 ];
 	
 }

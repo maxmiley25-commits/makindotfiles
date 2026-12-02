@@ -1,13 +1,15 @@
 { config, pkgs, ... }:{
 programs.bash = {
 shellAliases = {
-	editnix = "sudo nano ~/makindotfiles/configuration.nix";
-	editbash = "sudo nano ~/makindotfiles/bash.nix";
-	editpack = "sudo nano ~/makindotfiles/packages.nix";
-	editflake = "sudo nano ~/makindotfiles/flake.nix";
-	edithypr = "sudo nano ~/makindotfiles/hypr/hyprland.conf";
-	updatenix = "sudo nixos-rebuild switch --flake .#fruitsnacks";
-	rofi = "rofi -show drun";
+	editnix = "nano /home/fruitsnacks/makindotfiles/configuration.nix";
+	editbash = "nano /home/fruitsnacks/makindotfiles/bash.nix";
+	editpack = "nano /home/fruitsnacks/makindotfiles/packages.nix";
+	editflake = "nano /home/fruitsnacks/makindotfiles/flake.nix";
+	edithypr = "nano /home/fruitsnacks/makindotfiles/hypr/hyprland.conf";
+	mypython = "cd /home/fruitsnacks/makindotfiles/python";
+	files = "cd /home/fruitsnacks/makindotfiles";
+	wallpapers = "cd /home/fruitsnacks/makindotfiles/wallpapers";
+	update = "python /home/fruitsnacks/makindotfiles/python/update.py";
 };
 };
 }

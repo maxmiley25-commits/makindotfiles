@@ -1,0 +1,152 @@
+/* ranger097 
+@import url("/home/ranger/ranger097_nixos_dotfiles/waybar/colors-rgba.css");*/
+
+window#waybar {
+background-color: black;
+border-top: 0px solid black;
+border-radius: 0px;
+}
+
+#custom-button1,
+#custom-button2,
+#custom-button3,
+#custom-button4,
+#custom-button5,
+#custom-button6,
+#custom-button7,
+#custom-button8,
+#custom-button9,
+#custom-button10 {
+padding-top: 3px;
+padding-bottom: 3px;
+margin-right: 0px;
+font-family: Maple Mono NF CN Regular;
+font-size: 15px;
+font-weight: 400;
+transition: all 0.4s ease;
+padding-right: 5px;
+padding-left: 5px;
+color: orange;
+margin-bottom: 4px;
+margin-top: 4px;
+background-color: transparent;
+}
+
+#mpris,
+#cpu,
+#memory,
+#battery,
+#clock,
+#pulseaudio,
+#bluetooth,
+#network,
+#custom-power,
+#custom-themes,
+#volume {
+padding-top: 3px;
+padding-bottom: 3px;
+padding-left: 5px;
+padding-right: 5px;
+margin: 0px 5px 0px 0px;
+font-family: Maple Mono NF CN Regular;
+font-size: 15px;
+font-weight: 400;
+color: white;
+border-radius: 100px;
+margin-bottom: 4px;
+margin-top: 4px;
+background-color: transparent;
+}
+
+#bluetooth {
+}
+
+#network {
+}
+
+#custom-power {
+background-color: transparent;
+}
+
+
+#clock {
+background-color: transparent;
+}
+
+
+#custom-button1,
+#custom-button2,
+#custom-button3,
+#custom-button4,
+#custom-button5,
+#custom-button6,
+#custom-button7,
+#custom-button8,
+#custom-button9,
+#custom-button10,
+#mpris,
+#cpu,
+#memory,
+#battery,
+#clock,
+#pulseaudio,
+#volume,
+#bluetooth, 
+#network,
+#custom-power,
+#custom-themes,
+#clock {
+color: white;
+border-radius: 0px;
+}
+
+#custom-button1,
+#custom-button2,
+#custom-button3,
+#custom-button4,
+#custom-button5,
+#custom-button6,
+#custom-button7,
+#custom-button8,
+#custom-button9,
+#custom-button10 {
+border-radius: 0px;
+color: orange;
+}
+
+
+#custom-power {
+color: orange;
+}
+
+#network {
+color: orange;
+}
+
+#bluetooth {
+color: orange;
+}
+
+#cpu {
+color: orange;
+}
+
+#memory {
+color: orange;
+}
+
+#pulseaudio {
+color: orange;
+}
+
+#clock {
+color: orange;
+}
+
+#battery {
+color: orange;
+}
+
+#custom-button10 {
+margin-right: 5px;
+}
