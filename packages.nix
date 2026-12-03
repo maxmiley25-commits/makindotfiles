@@ -10,7 +10,7 @@ environment.systemPackages = with pkgs; [
 	steam
 	waybar
 	kitty
-	libreoffice-fresh
+	libreoffice
 	lsd
 	dtrx
 	sioyek
@@ -18,7 +18,7 @@ environment.systemPackages = with pkgs; [
 	python3
 	vite
 	openjdk
-	swww
+	awww
 	exercism
 	live-server
 	maven

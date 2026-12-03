@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:{
+ config, pkgs, ... }:{
 programs.bash = {
 shellAliases = {
 	editnix = "nano /home/fruitsnacks/makindotfiles/configuration.nix";
@@ -6,10 +6,10 @@ shellAliases = {
 	editpack = "nano /home/fruitsnacks/makindotfiles/packages.nix";
 	editflake = "nano /home/fruitsnacks/makindotfiles/flake.nix";
 	edithypr = "nano /home/fruitsnacks/makindotfiles/hypr/hyprland.conf";
-	mypython = "cd /home/fruitsnacks/makindotfiles/python";
+	mypython = "cd /home/fruitsnacks/makindotfiles/sripts/python";
 	files = "cd /home/fruitsnacks/makindotfiles";
 	wallpapers = "cd /home/fruitsnacks/makindotfiles/wallpapers";
-	update = "python /home/fruitsnacks/makindotfiles/python/update.py";
+	update = "python /home/fruitsnacks/makindotfiles/scripts/python/update.py";
 };
 };
 }

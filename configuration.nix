@@ -55,9 +55,7 @@
       enable = true;
       theme = "spinfinity";
     };
-    kernelPackages = pkgs.linuxPackages_latest;
     blacklistedKernelModules = [ "nouveau" ];
-    initrd.kernelModules = [ "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
 
     # Enable "Silent boot"
     consoleLogLevel = 3;
@@ -65,9 +63,6 @@
       "quiet"
       "rd.udev.log_level=3"
       "rd.systemd.show_status=auto"
-      "i915.enable_guc=0"
-      "nvidia_drm.modeset=1"
-      "nvidia_drm.fbdev=1"
     ];
   };
 
@@ -82,8 +77,8 @@
      open = true;
      modesetting.enable = true;
      nvidiaSettings = true;
-     package = config.boot.kernelPackages.nvidiaPackages.latest;
-   };
+     branch = "stable";
+    };
 
   # Enable networking
   networking.networkmanager.enable = true;
