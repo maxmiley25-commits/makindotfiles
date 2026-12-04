@@ -43,13 +43,9 @@
   boot = {
     loader = {
       efi.canTouchEfiVariables = true;
-      systemd-boot.enable = false;
+      systemd-boot.enable = true;
       timeout = 1;
-      grub = {
-        enable = false;
-        device = "nodev";
-        efiSupport = true;
-      };
+      grub.enable = false;
     };
     plymouth = {
       enable = true;
