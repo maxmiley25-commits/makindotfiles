@@ -31,6 +31,7 @@ environment.systemPackages = with pkgs; [
 	piper
 	ghostty
 	discord
+	godot
 ];
 	
 }

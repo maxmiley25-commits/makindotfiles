@@ -46,8 +46,10 @@ programs.freetube = {
 #programs.ghostty.settings = {};
 
 wayland.windowManager.hyprland = {
+package = null;
+portalPackage = null;
 enable = true;
-#configType = "hyprlang";
+configType = "hyprlang";
 systemd.enable = false;
 #extraConfig
 };
