@@ -25,7 +25,7 @@
 #    ".config/alacritty".source = ./alacritty;
 #    ".config/ghostty/config".source = ./ghostty/config;
 #    ".config/niri/config.kdl".source = ./niri/config.kdl;
-    ".config/hypr/hyprland.conf".source = ./hypr/hyprland.conf;
+    ".config/hypr/hyprland.lua".source = ./hypr/hyprland.lua;
   };
 
 programs.freetube = {

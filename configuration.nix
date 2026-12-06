@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ config, pkgs, inputs, ... }:
+{ config, pkgs, ... }:
 
 {
   imports =
@@ -18,7 +18,7 @@
    experimental-features = [ "nix-command" "flakes" ];
    warn-dirty = false;
 };
-
+  home-manager.users.fruitsnacks = import ./home.nix;
   security.sudo.wheelNeedsPassword = false;
 
   networking.hostName = "fruitsnacks"; # Define your hostname.
