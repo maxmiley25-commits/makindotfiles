@@ -29,7 +29,6 @@ environment.systemPackages = with pkgs; [
 	networkmanagerapplet
 	networkmanager
 	piper
-	ghostty
 	discord
 	godot
 ];

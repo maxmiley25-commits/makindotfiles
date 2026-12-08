@@ -35,14 +35,14 @@ local browser = "google-chrome"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 --
--- hl.on("hyprland.start", function () 
+ hl.on("hyprland.start", function () 
 --  hl.exec_cmd(terminal)
 --  hl.exec_cmd("nm-applet")
 --  hl.exec_cmd("waybar & hyprpaper & firefox")
-    hl.exec_cmd("awww-daemon")
+    hl.exec_cmd("awww-daemon &")
     hl.exec_cmd("awww img /home/fruitsnacks/makindotfiles/wallpapers/warhammer.png")
-    hl.exec_cmd("waybar -c '/home/fruitsnacks/makindotfiles/waybar/this.jsonc' -s '/home/fruitsnacks/makindotfiles/waybar/that.css'")
--- end)
+    hl.exec_cmd("waybar -c '/home/fruitsnacks/makindotfiles/waybar/this.jsonc' -s '/home/fruitsnacks/makindotfiles/waybar/that.css' &")
+ end)
 
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----

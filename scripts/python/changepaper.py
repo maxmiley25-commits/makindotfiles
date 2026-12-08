@@ -1,4 +1,4 @@
 import subprocess
 
-subprocess.run(["awww-daemon"])
+img = 
 subprocess.run(["awww","img","/home/fruitsnacks/makindotfiles/wallpapers/warhammer.png"])
